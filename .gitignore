@@ -1,0 +1,22 @@
+# JMeter outputs
+*.jtl
+reports/load-test/html-report*/
+reports/spike-test/html-report*/
+reports/load-test/jmeter*.log
+reports/spike-test/jmeter*.log
+
+# JMeter temp files
+jmeter.log
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+*.iml
+.vscode/
+.idea/
+
+# Java
+*.class
